@@ -1,9 +1,8 @@
 import telebot
 import requests
 
-bot = telebot.TeleBot("8150589266:AAEFKOWwIUTCMwbRW23tqxG2gl77J5G1jd0")
+bot = telebot.TeleBot("token")
 user_currency = {}
-
 # Стартовое меню
 @bot.message_handler(commands=["start"])
 def start(message):
